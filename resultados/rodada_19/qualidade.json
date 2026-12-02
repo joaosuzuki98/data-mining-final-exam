@@ -1,0 +1,53 @@
+{
+  "linhas_arquivo": 9165,
+  "linhas_periodo": 2280,
+  "nulos_por_coluna": {
+    "ID": 0,
+    "rodata": 0,
+    "data": 0,
+    "mandante": 0,
+    "visitante": 0,
+    "mandante_Placar": 0,
+    "visitante_Placar": 0
+  },
+  "ids_duplicados": 0,
+  "linhas_duplicadas": 0,
+  "temporadas": {
+    "2020": {
+      "partidas": 380,
+      "clubes": 20,
+      "inicio": "2020-08-08",
+      "fim": "2021-02-25"
+    },
+    "2021": {
+      "partidas": 380,
+      "clubes": 20,
+      "inicio": "2021-05-29",
+      "fim": "2021-12-09"
+    },
+    "2022": {
+      "partidas": 380,
+      "clubes": 20,
+      "inicio": "2022-04-09",
+      "fim": "2022-11-13"
+    },
+    "2023": {
+      "partidas": 380,
+      "clubes": 20,
+      "inicio": "2023-04-15",
+      "fim": "2023-12-06"
+    },
+    "2024": {
+      "partidas": 380,
+      "clubes": 20,
+      "inicio": "2024-04-13",
+      "fim": "2024-12-08"
+    },
+    "2025": {
+      "partidas": 380,
+      "clubes": 20,
+      "inicio": "2025-03-29",
+      "fim": "2025-12-07"
+    }
+  }
+}

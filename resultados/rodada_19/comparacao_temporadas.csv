@@ -1,0 +1,7 @@
+temporada,z4_parcial,rebaixados,no_z4_parcial_e_rebaixados,escaparam,cairam_fora_do_z4_parcial
+2020,"['Athletico-PR', 'Coritiba', 'Bragantino', 'Goias']","['Vasco', 'Goias', 'Coritiba', 'Botafogo-RJ']","['Coritiba', 'Goias']","['Athletico-PR', 'Bragantino']","['Vasco', 'Botafogo-RJ']"
+2021,"['America-MG', 'Gremio', 'Sport', 'Chapecoense']","['Gremio', 'Bahia', 'Sport', 'Chapecoense']","['Gremio', 'Sport', 'Chapecoense']",['America-MG'],['Bahia']
+2022,"['Cuiaba', 'Atletico-GO', 'Juventude', 'Fortaleza']","['Ceara', 'Atletico-GO', 'Avai', 'Juventude']","['Atletico-GO', 'Juventude']","['Cuiaba', 'Fortaleza']","['Ceara', 'Avai']"
+2023,"['Santos', 'Vasco', 'Coritiba', 'America-MG']","['Santos', 'Goias', 'Coritiba', 'America-MG']","['Santos', 'Coritiba', 'America-MG']",['Vasco'],['Goias']
+2024,"['Fluminense', 'Gremio', 'Vitoria', 'Atletico-GO']","['Athletico-PR', 'Criciuma', 'Atletico-GO', 'Cuiaba']",['Atletico-GO'],"['Fluminense', 'Gremio', 'Vitoria']","['Athletico-PR', 'Criciuma', 'Cuiaba']"
+2025,"['Vitoria', 'Juventude', 'Fortaleza', 'Sport']","['Ceara', 'Fortaleza', 'Juventude', 'Sport']","['Juventude', 'Fortaleza', 'Sport']",['Vitoria'],['Ceara']

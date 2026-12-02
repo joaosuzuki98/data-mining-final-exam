@@ -1,0 +1,361 @@
+{
+  "pergunta": "Entre os times no Z4 após o recorte de rodadas, quantos e quais terminaram rebaixados?",
+  "rodada": 19,
+  "temporadas": [
+    {
+      "temporada": 2020,
+      "z4_parcial": [
+        "Athletico-PR",
+        "Coritiba",
+        "Bragantino",
+        "Goias"
+      ],
+      "rebaixados": [
+        "Vasco",
+        "Goias",
+        "Coritiba",
+        "Botafogo-RJ"
+      ],
+      "no_z4_parcial_e_rebaixados": [
+        "Coritiba",
+        "Goias"
+      ],
+      "escaparam": [
+        "Athletico-PR",
+        "Bragantino"
+      ],
+      "cairam_fora_do_z4_parcial": [
+        "Vasco",
+        "Botafogo-RJ"
+      ]
+    },
+    {
+      "temporada": 2021,
+      "z4_parcial": [
+        "America-MG",
+        "Gremio",
+        "Sport",
+        "Chapecoense"
+      ],
+      "rebaixados": [
+        "Gremio",
+        "Bahia",
+        "Sport",
+        "Chapecoense"
+      ],
+      "no_z4_parcial_e_rebaixados": [
+        "Gremio",
+        "Sport",
+        "Chapecoense"
+      ],
+      "escaparam": [
+        "America-MG"
+      ],
+      "cairam_fora_do_z4_parcial": [
+        "Bahia"
+      ]
+    },
+    {
+      "temporada": 2022,
+      "z4_parcial": [
+        "Cuiaba",
+        "Atletico-GO",
+        "Juventude",
+        "Fortaleza"
+      ],
+      "rebaixados": [
+        "Ceara",
+        "Atletico-GO",
+        "Avai",
+        "Juventude"
+      ],
+      "no_z4_parcial_e_rebaixados": [
+        "Atletico-GO",
+        "Juventude"
+      ],
+      "escaparam": [
+        "Cuiaba",
+        "Fortaleza"
+      ],
+      "cairam_fora_do_z4_parcial": [
+        "Ceara",
+        "Avai"
+      ]
+    },
+    {
+      "temporada": 2023,
+      "z4_parcial": [
+        "Santos",
+        "Vasco",
+        "Coritiba",
+        "America-MG"
+      ],
+      "rebaixados": [
+        "Santos",
+        "Goias",
+        "Coritiba",
+        "America-MG"
+      ],
+      "no_z4_parcial_e_rebaixados": [
+        "Santos",
+        "Coritiba",
+        "America-MG"
+      ],
+      "escaparam": [
+        "Vasco"
+      ],
+      "cairam_fora_do_z4_parcial": [
+        "Goias"
+      ]
+    },
+    {
+      "temporada": 2024,
+      "z4_parcial": [
+        "Fluminense",
+        "Gremio",
+        "Vitoria",
+        "Atletico-GO"
+      ],
+      "rebaixados": [
+        "Athletico-PR",
+        "Criciuma",
+        "Atletico-GO",
+        "Cuiaba"
+      ],
+      "no_z4_parcial_e_rebaixados": [
+        "Atletico-GO"
+      ],
+      "escaparam": [
+        "Fluminense",
+        "Gremio",
+        "Vitoria"
+      ],
+      "cairam_fora_do_z4_parcial": [
+        "Athletico-PR",
+        "Criciuma",
+        "Cuiaba"
+      ]
+    },
+    {
+      "temporada": 2025,
+      "z4_parcial": [
+        "Vitoria",
+        "Juventude",
+        "Fortaleza",
+        "Sport"
+      ],
+      "rebaixados": [
+        "Ceara",
+        "Fortaleza",
+        "Juventude",
+        "Sport"
+      ],
+      "no_z4_parcial_e_rebaixados": [
+        "Juventude",
+        "Fortaleza",
+        "Sport"
+      ],
+      "escaparam": [
+        "Vitoria"
+      ],
+      "cairam_fora_do_z4_parcial": [
+        "Ceara"
+      ]
+    }
+  ],
+  "comparacao_grupos": {
+    "no_z4_parcial": {
+      "campanhas": 24,
+      "rebaixadas": 14,
+      "nao_rebaixadas": 10,
+      "percentual_rebaixadas": 58.33,
+      "medias_na_rodada": {
+        "pontos": 15.58,
+        "vitorias": 3.38,
+        "saldo_gols": -11.71
+      }
+    },
+    "fora_do_z4_parcial": {
+      "campanhas": 96,
+      "rebaixadas": 10,
+      "nao_rebaixadas": 86,
+      "percentual_rebaixadas": 10.42,
+      "medias_na_rodada": {
+        "pontos": 28.25,
+        "vitorias": 7.55,
+        "saldo_gols": 2.93
+      }
+    }
+  },
+  "pares_mais_semelhantes": [
+    {
+      "campanha_a": "Atletico-GO (2020)",
+      "campanha_b": "Gremio (2025)",
+      "distancia": 0.132,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Fortaleza (2021)",
+      "campanha_b": "Fluminense (2022)",
+      "distancia": 0.132,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Atletico-MG (2022)",
+      "campanha_b": "Sao Paulo (2024)",
+      "distancia": 0.1688,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Cruzeiro (2024)",
+      "campanha_b": "Fortaleza (2024)",
+      "distancia": 0.1688,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Cuiaba (2021)",
+      "campanha_b": "Ceara (2022)",
+      "distancia": 0.1688,
+      "rebaixado_a": false,
+      "rebaixado_b": true
+    },
+    {
+      "campanha_a": "Fluminense (2025)",
+      "campanha_b": "Bragantino (2025)",
+      "distancia": 0.1688,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Fortaleza (2021)",
+      "campanha_b": "Bragantino (2021)",
+      "distancia": 0.1688,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Santos (2021)",
+      "campanha_b": "Goias (2022)",
+      "distancia": 0.1688,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Athletico-PR (2023)",
+      "campanha_b": "Bahia (2024)",
+      "distancia": 0.1774,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    },
+    {
+      "campanha_a": "Atletico-MG (2020)",
+      "campanha_b": "Flamengo (2023)",
+      "distancia": 0.1774,
+      "rebaixado_a": false,
+      "rebaixado_b": false
+    }
+  ],
+  "empates_nao_resolvidos_pelos_quatro_criterios": [],
+  "validacao_rebaixados": {
+    "2020": {
+      "coincide_com_referencia": true,
+      "calculados": [
+        "Botafogo-RJ",
+        "Coritiba",
+        "Goias",
+        "Vasco"
+      ],
+      "referencia": [
+        "Botafogo-RJ",
+        "Coritiba",
+        "Goias",
+        "Vasco"
+      ]
+    },
+    "2021": {
+      "coincide_com_referencia": true,
+      "calculados": [
+        "Bahia",
+        "Chapecoense",
+        "Gremio",
+        "Sport"
+      ],
+      "referencia": [
+        "Bahia",
+        "Chapecoense",
+        "Gremio",
+        "Sport"
+      ]
+    },
+    "2022": {
+      "coincide_com_referencia": true,
+      "calculados": [
+        "Atletico-GO",
+        "Avai",
+        "Ceara",
+        "Juventude"
+      ],
+      "referencia": [
+        "Atletico-GO",
+        "Avai",
+        "Ceara",
+        "Juventude"
+      ]
+    },
+    "2023": {
+      "coincide_com_referencia": true,
+      "calculados": [
+        "America-MG",
+        "Coritiba",
+        "Goias",
+        "Santos"
+      ],
+      "referencia": [
+        "America-MG",
+        "Coritiba",
+        "Goias",
+        "Santos"
+      ]
+    },
+    "2024": {
+      "coincide_com_referencia": true,
+      "calculados": [
+        "Athletico-PR",
+        "Atletico-GO",
+        "Criciuma",
+        "Cuiaba"
+      ],
+      "referencia": [
+        "Athletico-PR",
+        "Atletico-GO",
+        "Criciuma",
+        "Cuiaba"
+      ]
+    },
+    "2025": {
+      "coincide_com_referencia": true,
+      "calculados": [
+        "Ceara",
+        "Fortaleza",
+        "Juventude",
+        "Sport"
+      ],
+      "referencia": [
+        "Ceara",
+        "Fortaleza",
+        "Juventude",
+        "Sport"
+      ]
+    }
+  },
+  "limites": [
+    "Análise retrospectiva, não previsão ou relação causal.",
+    "A classificação parcial considera todos os jogos das rodadas incluídas, mesmo adiados.",
+    "Empates após pontos, vitórias, saldo e gols pró são ordenados alfabeticamente e sinalizados; não se decide a fronteira do Z4 assim.",
+    "Os resultados finais foram conferidos com fonte externa para os rebaixados, não para todas as posições."
+  ]
+}

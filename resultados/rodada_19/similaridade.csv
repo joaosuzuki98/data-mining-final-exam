@@ -1,0 +1,11 @@
+campanha_a,campanha_b,distancia,rebaixado_a,rebaixado_b
+Atletico-GO (2020),Gremio (2025),0.132,False,False
+Fortaleza (2021),Fluminense (2022),0.132,False,False
+Atletico-MG (2022),Sao Paulo (2024),0.1688,False,False
+Cruzeiro (2024),Fortaleza (2024),0.1688,False,False
+Cuiaba (2021),Ceara (2022),0.1688,False,True
+Fluminense (2025),Bragantino (2025),0.1688,False,False
+Fortaleza (2021),Bragantino (2021),0.1688,False,False
+Santos (2021),Goias (2022),0.1688,False,False
+Athletico-PR (2023),Bahia (2024),0.1774,False,False
+Atletico-MG (2020),Flamengo (2023),0.1774,False,False
